@@ -1,0 +1,14 @@
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/bin/Debug/net8.0/ZAlgorithmZ
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/bin/Debug/net8.0/ZAlgorithmZ.deps.json
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/bin/Debug/net8.0/ZAlgorithmZ.runtimeconfig.json
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/bin/Debug/net8.0/ZAlgorithmZ.dll
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/bin/Debug/net8.0/ZAlgorithmZ.pdb
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/obj/Debug/net8.0/ZAlgorithmZ.GeneratedMSBuildEditorConfig.editorconfig
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/obj/Debug/net8.0/ZAlgorithmZ.AssemblyInfoInputs.cache
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/obj/Debug/net8.0/ZAlgorithmZ.AssemblyInfo.cs
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/obj/Debug/net8.0/ZAlgorithmZ.csproj.CoreCompileInputs.cache
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/obj/Debug/net8.0/ZAlgorithmZ.dll
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/obj/Debug/net8.0/refint/ZAlgorithmZ.dll
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/obj/Debug/net8.0/ZAlgorithmZ.pdb
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/obj/Debug/net8.0/ZAlgorithmZ.genruntimeconfig.cache
+/Users/adolfoarroyo/Documents/Tecmx/quinto semestre/algoritmos avanzados/src/ZAlgorithm/ZAlgorithmZ/obj/Debug/net8.0/ref/ZAlgorithmZ.dll
